@@ -1,0 +1,264 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 980px;
+    padding: 20px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.left-side {
+    max-width: 500px;
+}
+
+.fb-logo {
+    width: 60px;
+    margin-bottom: 20px;
+}
+
+.left-side h2 {
+    font-size: 28px;
+    font-weight: normal;
+    line-height: 32px;
+    width: 500px;
+    margin-top: 20px;
+}
+
+.right-side {
+    width: 396px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-box {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 14px 16px;
+    font-size: 17px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #1877f2;
+    box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+.login-btn {
+    background-color: #1877f2;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    line-height: 48px;
+    padding: 0 16px;
+    transition: background-color 0.2s;
+}
+
+.login-btn:hover {
+    background-color: #166fe5;
+}
+
+.forgot-pass {
+    display: block;
+    margin: 15px 0 20px;
+    color: #1877f2;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forgot-pass:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #dadde1;
+    margin: 0 0 20px;
+}
+
+.create-btn {
+    background-color: #42b72a;
+    color: #fff;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 0 16px;
+    line-height: 48px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: auto;
+    display: inline-block;
+    transition: background-color 0.2s;
+}
+
+.create-btn:hover {
+    background-color: #36a420;
+}
+
+.create-page {
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.create-page a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.create-page a:hover {
+    text-decoration: underline;
+}
+
+/* Tablet and below */
+@media (max-width: 900px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .left-side {
+        max-width: 400px;
+    }
+
+    .left-side h2 {
+        font-size: 24px;
+        width: auto;
+    }
+
+    .fb-logo {
+        margin: 0 auto;
+        display: block;
+    }
+
+    .right-side {
+        width: 100%;
+        max-width: 396px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    body {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .content {
+        gap: 20px;
+    }
+
+    .left-side {
+        padding: 0 15px;
+    }
+
+    .fb-logo {
+        display: block;
+        margin: 0 auto 10px;
+        width: 60px;
+    }
+
+    .left-side h2 {
+        font-size: 16px;
+        line-height: 22px;
+        margin-top: 0;
+        font-weight: normal;
+    }
+
+    .right-side {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 15px;
+    }
+
+    .login-box {
+        padding: 15px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    input {
+        padding: 12px 14px;
+        font-size: 16px;
+    }
+
+    .login-btn {
+        font-size: 18px;
+        line-height: 42px;
+    }
+
+    .create-btn {
+        font-size: 16px;
+        line-height: 42px;
+        padding: 0 12px;
+    }
+
+    .create-page {
+        font-size: 13px;
+        margin-top: 20px;
+        padding: 0 10px;
+    }
+}
+
+/* Small mobile phones */
+@media (max-width: 360px) {
+    .fb-circle-logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .left-side h2 {
+        font-size: 15px;
+        line-height: 20px;
+    }
+
+    input {
+        font-size: 15px;
+        padding: 10px 12px;
+    }
+
+    .login-btn,
+    .create-btn {
+        font-size: 15px;
+        line-height: 38px;
+    }
+}
